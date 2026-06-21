@@ -103,7 +103,9 @@ app.use("/", userRouter);
 // app.all("/*",(req,res,next)=>{
 //     next(new ExpressError(404,"page not found!"));
 // });
-
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
 
 // 404 handler (last me)
 app.use((req,res,next)=>{
